@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 110" width="800" height="110" role="img" aria-label="thanks for visiting my sanctuary">
+<style>text{font-family:'DM Mono',ui-monospace,Menlo,Consolas,monospace}.w{animation:w 6s ease-in-out infinite alternate}@keyframes w{from{transform:translateX(-14px)}to{transform:translateX(14px)}}.steam{animation:s 3s ease-in-out infinite}@keyframes s{0%{transform:translateY(0);opacity:0}30%{opacity:.8}100%{transform:translateY(-10px);opacity:0}}</style>
+<g class="w"><path d="M-20 70 Q 100 40 220 66 T 460 62 T 700 64 T 840 58 V 120 H -20 Z" fill="#F2C98F"/></g>
+<path d="M0 82 Q 130 58 260 80 T 520 78 T 800 74 V 110 H 0 Z" fill="#E09F5A"/>
+<path d="M0 98 Q 160 80 320 96 T 640 94 T 800 92 V 110 H 0 Z" fill="#E07A3F"/>
+<text x="400" y="34" text-anchor="middle" font-size="13" font-weight="bold" fill="#2B1B17">&gt; thanks for visiting my sanctuary. the kettle's on.</text>
+<text x="400" y="54" text-anchor="middle" font-size="11" fill="#2B1B17" opacity=".75">&gt; if the sun sets, the lo-fi night shift begins.</text>
+<g class="steam"><path d="M392 20 q-4 -6 0 -10" stroke="#2B1B17" stroke-width="1.5" fill="none" opacity=".4"/></g>
+</svg>
