@@ -39,7 +39,7 @@
 
 ---
 
-## [3] Contact <sub>(laptop desktop icons)</sub>
+##  Contact <sub></sub>
 
 <!-- EDIT: ganti 5 link ini (sama seperti 5 ikon di laptop webmu) -->
 <p align="center">
@@ -50,7 +50,7 @@
   <a href="https://adhistyawildan.carrd.co/"><img src="https://img.shields.io/badge/Portfolio-7D6A97?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2B1B17"/></a>
 </p>
 
-## [4] Inventory <sub>(tools)</sub>
+##  Tools Inventory <sub></sub>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-2B1B17?style=for-the-badge&logo=python&logoColor=E09F5A"/>
@@ -68,7 +68,7 @@
   <img src="https://img.shields.io/badge/Docker-2B1B17?style=for-the-badge&logo=docker&logoColor=6BB9F0"/>
 </p>
 
-## [5] Party & activity <sub>(contributors · open source · recent activity)</sub>
+##  Party & activity <sub></sub>
 
 <!-- EDIT: ganti YOUR-PORTFOLIO-REPO dengan nama repo web portfolio-mu. Avatar kontributor muncul otomatis -->
 ### 🤝 Party members (contributors)
