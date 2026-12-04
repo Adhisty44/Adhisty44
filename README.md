@@ -91,7 +91,7 @@
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-## [6] Recruiter pack <sub>(TL;DR · résumé · certificates)</sub>
+## Recruiter pack <sub>(résumé · certificates)</sub>
 
 ```text
 ┌────────────────────── TL;DR FOR RECRUITERS ──────────────────────┐
