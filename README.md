@@ -94,13 +94,13 @@
 ## Recruiter pack <sub>(résumé · certificates)</sub>
 
 ```text
-┌────────────────────── TL;DR FOR RECRUITERS ──────────────────────┐
-│  Looking for : internship / junior roles (ML · CV · NLP · Web)   │
-│  Strengths   : learns fast · ships in small steps · team player  │
-│  Proof       : clean repositories in my GitHub account           │
-│  Timezone    : Asia/Jakarta (UTC+7) · remote-friendly            │
-│  Reply time  : ~24h                                              │
-└──────────────────────────────────────────────────────────────────┘
+┌────────────────────── TL;DR FOR RECRUITERS ─────────────────────┐
+│  Looking for : internship / junior roles (ML · CV · NLP · Web)          │
+│  Strengths   : learns fast · ships in small steps · team player         │
+│  Proof       : clean repositories in my GitHub account                  │
+│  Timezone    : Asia/Jakarta (UTC+7) · remote-friendly                   │
+│  Reply time  : ~24h                                                     │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 <!-- EDIT: ganti link résumé (Google Drive / file PDF di repo ini) -->
