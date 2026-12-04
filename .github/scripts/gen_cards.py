@@ -43,12 +43,16 @@ def fetch(user, token):
     pinned = [n for n in u["pinnedItems"]["nodes"] if n] or repos[:6]
     days = [x for w in c["contributionCalendar"]["weeks"] for x in w["contributionDays"]]
     avatar = None
-    try:
-        url = u["avatarUrl"] + ("&" if "?" in u["avatarUrl"] else "?") + "s=300"
-        r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "profile-cards"}), timeout=30)
-        avatar = f'data:{r.headers.get_content_type()};base64,' + base64.b64encode(r.read()).decode()
-    except Exception as e:
-        print("avatar skipped:", e)
+    base = u["avatarUrl"] + ("&" if "?" in u["avatarUrl"] else "?") + "s=300"
+    for url in (base, f"https://github.com/{user}.png?size=300", f"https://avatars.githubusercontent.com/{user}?s=300"):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "profile-cards"}), timeout=30)
+            ctype = r.headers.get_content_type()
+            if not ctype.startswith("image/"): raise ValueError("not an image: " + ctype)
+            avatar = f"data:{ctype};base64," + base64.b64encode(r.read()).decode()
+            print("avatar ok:", url); break
+        except Exception as e:
+            print("avatar failed:", url, e)
     return dict(login=u["login"], name=u["name"] or u["login"], bio=u["bio"] or "", avatar=avatar,
         followers=u["followers"]["totalCount"], repos=u["repositories"]["totalCount"],
         stars=sum(r["stargazerCount"] for r in repos), contrib_to=u["repositoriesContributedTo"]["totalCount"],
