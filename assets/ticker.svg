@@ -4,10 +4,10 @@ text{font-family:'DM Mono',ui-monospace,Menlo,Consolas,monospace}
 .run{animation:run 22s linear infinite}
 @keyframes run{from{transform:translateX(800px)}to{transform:translateX(-1250px)}}
 </style>
-<defs><clipPath id="c"><rect x="14" y="8" width="772" height="24" rx="5"/></clipPath></defs>
+<defs><clipPath id="c"><rect x="72" y="8" width="716" height="24"/></clipPath></defs>
 <rect x="6" y="9" width="790" height="28" rx="7" fill="#2B1B17"/>
 <rect x="3" y="4" width="790" height="28" rx="7" fill="#FAF3E8" stroke="#2B1B17" stroke-width="3"/>
+<g clip-path="url(#c)"><g class="run"><text x="70" y="23" font-size="12.5" font-weight="bold" fill="#2B1B17">*  Hi, I'm Adhistya Wildan - welcome to my sanctuary   *   ML · CV · NLP · Data   *   open to internships &amp; junior roles   *   I build cozy things with code   *   the kettle's on</text></g></g>
 <rect x="3" y="4" width="64" height="28" rx="7" fill="#E07A3F" stroke="#2B1B17" stroke-width="3"/>
 <text x="35" y="22" text-anchor="middle" font-size="10" font-weight="bold" fill="#FAF3E8" letter-spacing="1.5">NEWS</text>
-<g clip-path="url(#c)"><g class="run"><text x="70" y="23" font-size="12.5" font-weight="bold" fill="#2B1B17">*  Hi, I'm Adhistya Wildan - welcome to my sanctuary   *   ML · CV · NLP · Data   *   open to internships &amp; junior roles   *   I build cozy things with code   *   the kettle's on</text></g></g>
 </svg>

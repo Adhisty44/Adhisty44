@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-<a href="#menu"><img src="https://img.shields.io/badge/▶_START_GAME-E07A3F?style=for-the-badge&labelColor=2B1B17"/></a>
+<a href="https://adhistyawildan.carrd.co/"><img src="https://img.shields.io/badge/▶_START_GAME-E07A3F?style=for-the-badge&labelColor=2B1B17"/></a>
 <a href="https://drive.google.com/drive/folders/1AKgXaCRded3aC6WUAnoy266O8CXOkJ9m?usp=sharing"><img src="https://img.shields.io/badge/📄_Résumé-E09F5A?style=for-the-badge&labelColor=2B1B17"/></a>
 <a href="mailto:adhistyawildan1100@gmail.com"><img src="https://img.shields.io/badge/✉️_Hire_me-B5473A?style=for-the-badge&labelColor=2B1B17"/></a>
 
@@ -39,13 +39,7 @@
 
 ---
 
-<a id="menu"></a>
-
-## `[ MAIN MENU ]` &nbsp; <sub>[1] About me and [2] Quest log are on the screen above ↑ · open the rest below</sub>
-
-<details>
-<summary><b>[3] &nbsp;Contact</b> &nbsp;<sub>(laptop desktop icons)</sub></summary>
-<br/>
+## [3] Contact <sub>(laptop desktop icons)</sub>
 
 <!-- EDIT: ganti 5 link ini (sama seperti 5 ikon di laptop webmu) -->
 <p align="center">
@@ -56,11 +50,7 @@
   <a href="https://adhistyawildan.carrd.co/"><img src="https://img.shields.io/badge/Portfolio-7D6A97?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2B1B17"/></a>
 </p>
 
-</details>
-
-<details>
-<summary><b>[4] &nbsp;Inventory</b> &nbsp;<sub>(tools)</sub></summary>
-<br/>
+## [4] Inventory <sub>(tools)</sub>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-2B1B17?style=for-the-badge&logo=python&logoColor=E09F5A"/>
@@ -78,11 +68,7 @@
   <img src="https://img.shields.io/badge/Docker-2B1B17?style=for-the-badge&logo=docker&logoColor=6BB9F0"/>
 </p>
 
-</details>
-
-<details>
-<summary><b>[5] &nbsp;Party &amp; activity</b> &nbsp;<sub>(contributors · open source · recent activity)</sub></summary>
-<br/>
+## [5] Party & activity <sub>(contributors · open source · recent activity)</sub>
 
 <!-- EDIT: ganti YOUR-PORTFOLIO-REPO dengan nama repo web portfolio-mu. Avatar kontributor muncul otomatis -->
 ### 🤝 Party members (contributors)
@@ -92,7 +78,6 @@
     <img src="https://contrib.rocks/image?repo=Adhisty44/Adhisty44" alt="contributors"/>
   </a>
 </p>
-
 
 <!-- EDIT: pr issue yang perah dibuat -->
 ### 🌍 Side missions (open-source contributions)
@@ -106,20 +91,16 @@
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-</details>
-
-<details>
-<summary><b>[6] &nbsp;Recruiter pack</b> &nbsp;<sub>(TL;DR · résumé · certificates)</sub></summary>
-<br/>
+## [6] Recruiter pack <sub>(TL;DR · résumé · certificates)</sub>
 
 ```text
-┌──────────────────── TL;DR FOR RECRUITERS ─────────────────────┐
-│  Looking for : internship / junior roles (ML · CV · NLP · Web)│
-│  Strengths   : learns fast · ships in small steps · team player│
-│  Proof       : clean repositories in my GitHub account        │
-│  Timezone    : Asia/Jakarta (UTC+7) · remote-friendly         │
-│  Reply time  : ~24h                                           │
-└───────────────────────────────────────────────────────────────┘
+┌────────────────────── TL;DR FOR RECRUITERS ──────────────────────┐
+│  Looking for : internship / junior roles (ML · CV · NLP · Web)   │
+│  Strengths   : learns fast · ships in small steps · team player  │
+│  Proof       : clean repositories in my GitHub account           │
+│  Timezone    : Asia/Jakarta (UTC+7) · remote-friendly            │
+│  Reply time  : ~24h                                              │
+└──────────────────────────────────────────────────────────────────┘
 ```
 
 <!-- EDIT: ganti link résumé (Google Drive / file PDF di repo ini) -->
@@ -128,19 +109,23 @@
   <a href="mailto:adhistyawildan1100@gmail.com?subject=Let's%20work%20together"><img src="https://img.shields.io/badge/✉️_Hire_me-B5473A?style=for-the-badge&labelColor=2B1B17"/></a>
 </p>
 
-### 🏅 Certificates wall <sub>(verified)</sub>
+### 🏆 Trophy shelf <sub>(achievements unlocked)</sub>
 
-| Badge | Certificate | Issuer | Year |
-| :---: |---|---|---|
-| <a href="https://www.credly.com/badges/fe4edff7-99dc-43c3-a555-23e6bc3c31c0/public_url"><img src="https://images.credly.com/size/220x220/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="85" alt="AWS Certified AI Practitioner Badge"/></a> | **AWS Certified AI Practitioner**<br/><sub><i>Click badge to verify on Credly</i></sub> | Amazon Web Services (AWS) | 2026 |
+<div align="center">
+
+<a href="https://www.credly.com/badges/fe4edff7-99dc-43c3-a555-23e6bc3c31c0/public_url"><img src="https://images.credly.com/size/220x220/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="150" alt="AWS Certified AI Practitioner badge"/></a>
+
+<a href="https://www.credly.com/badges/fe4edff7-99dc-43c3-a555-23e6bc3c31c0/public_url"><img src="./assets/cert-aws-ai.svg" alt="Achievement unlocked: AWS Certified AI Practitioner" width="100%"/></a>
+
+<sub>👆 tap the badge or the card to verify it on Credly · more trophies loading...</sub>
+
+</div>
 
 ### 🎓 Education & languages
 
 <!-- EDIT -->
 - 🎓 Student at Universitas Negeri Surabaya · Artificial Intelligence Undergraduate (S1) · expected graduation 2029
 - 🗣️ Bahasa Indonesia (native) · English (Limited Working Proficiency)
-
-</details>
 
 ---
 
