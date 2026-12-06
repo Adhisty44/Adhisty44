@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-<a href="https://adhistyawildan.pages.dev/"><img src="https://img.shields.io/badge/▶_START_GAME-E07A3F?style=for-the-badge&labelColor=2B1B17"/></a>
+<a href="https://adhistyawildan.pages.dev/"><img src="https://img.shields.io/badge/%E2%96%B6_MY_PORTFOLIO-E07A3F?style=for-the-badge&labelColor=2B1B17"/></a>
 <a href="https://drive.google.com/drive/folders/1AKgXaCRded3aC6WUAnoy266O8CXOkJ9m?usp=sharing"><img src="https://img.shields.io/badge/📄_Résumé-E09F5A?style=for-the-badge&labelColor=2B1B17"/></a>
 <a href="mailto:adhistyawildan1100@gmail.com"><img src="https://img.shields.io/badge/✉️_Hire_me-B5473A?style=for-the-badge&labelColor=2B1B17"/></a>
 
